@@ -4,6 +4,7 @@
 | ------ | ------ | ------ |
 | 16 Jan, 2023 | 4:00pm | 1 hour |
 | 23 Jan, 2023 | 4:00pm | 1 hour |
+| 26 Jan, 2023 | 8:00pm | 1 hour |
 
 All group members were in attendance.
 
@@ -19,6 +20,12 @@ All group members were in attendance.
 ### 23 Jan 2023
 
 - Setup the Github repo
-- Decide the user stories and assign work to the team members
+- Decide the core features and user stories
 - Confirm the architecture
 - Recheck the grading criteria for sprint 1
+
+### 26 Jan 2023
+
+- Review all issues created
+- Assign work for each sprint to team members
+- Go through each grading criteria to make sure the team didn't miss any important point
