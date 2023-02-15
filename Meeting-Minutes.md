@@ -59,4 +59,4 @@ All group members were in attendance.
 
 - Matt demonstrated how authentication works and how backend interacts with the database
 - Reviewed grading sheet to check if we forgot something
-- Reschedule the user stories and core features for each milestone to have a more reasonable workload and suitable for grading purpose
+- Rescheduled the user stories and core features for each milestone to have a more reasonable workload and suitable for grading purpose
