@@ -29,3 +29,34 @@ All group members were in attendance.
 - Review all issues created
 - Assign work for each sprint to team members
 - Go through each grading criteria to make sure the team didn't miss any important point
+
+# Sprint 2
+
+| Date | Time | Duration |
+| ------ | ------ | ------ |
+| 30 Jan, 2023 | 4:00pm | 1 hour |
+| 06 Feb, 2023 | 4:00pm | 1 hour |
+| 13 Feb, 2023 | 4:00pm | 1 hour |
+
+All group members were in attendance.
+
+## Meeting notes
+
+### 30 Jan, 2023
+
+- David will finish setting up architecture as soon as possible
+- Divided the presentation part and prepared for proposal presentation
+- This week should have architecture + hello world node.js app
+
+### 06 Feb, 2023
+
+- Reviewed infrastructure, docker stuff and Jenkins stuff David set up
+- Reviewed Tuan's beginning of the app
+- Created database diagram
+- Team members should start working on their items this week
+
+### 13 Feb, 2023
+
+- Matt demonstrated how authentication works and how backend interacts with the database
+- Reviewed grading sheet to check if we forgot something
+- Reschedule the user stories and core features for each milestone to have a more reasonable workload and suitable for grading purpose
