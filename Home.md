@@ -74,7 +74,7 @@ All group members were in attendance.
 
 ## Meeting notes
 
-### 30 Feb, 2023
+### 27 Feb, 2023
 
 - Discussed the tech seminar on March 9th
 - Agreed on the topic of the seminar: authentication security
@@ -86,7 +86,7 @@ All group members were in attendance.
 - Went through the presentation for technical sessions
 - Went through what we did last week and what we will do next week
 
-### 13 Feb, 2023
+### 13 Mar, 2023
 
 - Updates from people, on track feature-wise
 
