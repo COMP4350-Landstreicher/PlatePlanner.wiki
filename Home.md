@@ -60,3 +60,44 @@ All group members were in attendance.
 - Matt demonstrated how authentication works and how backend interacts with the database
 - Reviewed grading sheet to check if we forgot something
 - Rescheduled the user stories and core features for each milestone to have a more reasonable workload and suitable for grading purpose
+
+
+# Sprint 3
+
+| Date | Time | Duration |
+| ------ | ------ | ------ |
+| 27 Feb, 2023 | 4:00pm | .5 hour |
+| 06 Mar, 2023 | 4:00pm | .5 hour |
+| 13 Mar, 2023 | 4:00pm | .5 hour |
+
+All group members were in attendance.
+
+## Meeting notes
+
+### 30 Feb, 2023
+
+- Discussed the tech seminar on March 9th
+- Agreed on the topic of the seminar: authentication security
+- Reassigned the shopping list issue from Tuan to Matt 
+- Went through grading spreadsheet for Sprint 3
+
+### 06 Mar, 2023
+
+- Went through the presentation for technical sessions
+- Went through what we did last week and what we will do next week
+
+### 13 Feb, 2023
+
+- Updates from people, on track feature-wise
+
+To do:
+
+- Tests need to be written:
+    - 5 unit tests for front-end authentication
+    - 10 unit tests for shopping list
+    - 10 unit tests for recipe management
+    - 10 integration tests overall (2-3 for each feature)  [Tuan and Matt]
+    - 1 acceptance test per user story (12 total) [Trang and David]
+- Update documentation for new features
+- Add comments to code 
+- Put meeting minutes in GitHub
