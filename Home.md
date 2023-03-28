@@ -101,3 +101,37 @@ To do:
 - Update documentation for new features
 - Add comments to code 
 - Put meeting minutes in GitHub
+
+
+# Sprint 4
+
+| Date | Time | Duration |
+| ------ | ------ | ------ |
+| 20 Mar, 2023 | 4:00pm | .5 hour |
+| 27 Mar, 2023 | 4:00pm | .5 hour |
+
+
+All group members were in attendance.
+
+## Meeting notes
+
+### 20 Mar, 2023
+
+- Went over what need to be done in sprint 4
+
+To do:
+
+- David will do the security scan and load testing
+- Think of the content of the presentation
+- Look into coding style enforced (lint)
+
+### 27 Mar, 2023
+
+- Went over what need to be done in sprint 4
+
+To do:
+
+- David will finish up the security scan and load testing
+- Matt will write the content of the presentation
+- Trang will do lint for front-end and modify the css of the app and the slides for the presentation
+- Tuan will do lint for back-end
